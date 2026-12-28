@@ -1,0 +1,7 @@
+# Supabase CLI configuration for CODE CLUB (only the Edge Function is described here).
+# Run `supabase init` yourself if you also want local database settings; this file is safe to merge.
+
+[functions.run-code]
+# We check the signed-in student ourselves inside the function (auth.getUser), which works
+# with both the legacy anon key and the new publishable keys. See PHASE4.md.
+verify_jwt = false

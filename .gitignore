@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.local
+
+.env
+.env.*
+!.env.example
+# Supabase local state
+supabase/.temp/
+
+# TypeScript build cache
+*.tsbuildinfo

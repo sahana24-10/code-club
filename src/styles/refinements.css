@@ -1,0 +1,409 @@
+/* Refinements preserve the original layout, wordmark, palette and main heading. */
+:root {
+  font-weight: 600;
+}
+.nav-links,
+.nav-space {
+  font-size: 14px;
+  font-weight: 800;
+}
+.nav-links {
+  gap: 27px;
+}
+.dropdown strong {
+  font-size: 14px;
+  font-weight: 800;
+}
+.dropdown small {
+  font-size: 12px;
+  font-weight: 600;
+}
+.home {
+  position: relative;
+  isolation: isolate;
+}
+.home-kicker,
+.eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+}
+.hero-copy p {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.85;
+}
+.space-button strong {
+  font-size: 32px;
+  font-weight: 800;
+}
+.space-topline {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+.space-description {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+.home-footnote,
+.site-footer {
+  font-size: 12px;
+  font-weight: 600;
+}
+.loading-inner p {
+  font-size: 16px;
+  font-weight: 600;
+}
+.loading-caption {
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 42px;
+}
+.loader-track {
+  height: 12px;
+  margin: 65px 38px 0;
+  background: #292b251a;
+}
+.loader-head-position {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.character-head {
+  display: block;
+  position: relative;
+  width: 78px;
+  overflow: hidden;
+  filter: drop-shadow(0 3px 2px #292b2520);
+}
+.character-head img {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: auto;
+  max-width: none;
+}
+.loader-head-wobble {
+  transform-origin: 50% 65%;
+}
+/* The emitter is a child of the flying wrapper, so its curves follow the flight. */
+.flight-trail {
+  position: absolute;
+  top: 60%;
+  left: 0;
+  width: 100%;
+  height: 285px;
+  pointer-events: none;
+  z-index: -1;
+}
+.flight-trail svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 5px currentColor);
+}
+.trail-dot,
+.trail-sparkle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  box-shadow: 0 0 7px currentColor;
+}
+.trail-sparkle {
+  width: 13px;
+  height: 13px;
+  border-radius: 0;
+  clip-path: polygon(
+    50% 0,
+    61% 38%,
+    100% 50%,
+    61% 62%,
+    50% 100%,
+    39% 62%,
+    0 50%,
+    39% 38%
+  );
+}
+.decorative-accents {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.accent {
+  position: absolute;
+  display: block;
+  animation: accent-float 7s ease-in-out infinite;
+  opacity: 0.65;
+}
+.accent.star {
+  font-size: 25px;
+  line-height: 1;
+}
+.accent.ring {
+  width: 14px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.accent.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.accent.pill {
+  width: 15px;
+  height: 6px;
+  border-radius: 6px;
+  background: currentColor;
+  transform: rotate(-24deg);
+}
+.rose {
+  color: #d68da5;
+}
+.sky {
+  color: #79bad8;
+}
+.sage {
+  color: #91b578;
+}
+.lavender {
+  color: #aea1c8;
+}
+.accent:nth-child(1) {
+  left: 8%;
+  top: 15%;
+  animation-delay: -2s;
+}
+.accent:nth-child(2) {
+  right: 12%;
+  top: 9%;
+  animation-delay: -4s;
+}
+.accent:nth-child(3) {
+  left: 23%;
+  top: 27%;
+  animation-delay: -1s;
+}
+.accent:nth-child(4) {
+  right: 7%;
+  top: 34%;
+  font-size: 32px;
+  animation-delay: -3s;
+}
+.accent:nth-child(5) {
+  left: 7%;
+  top: 44%;
+  animation-delay: -5s;
+}
+.accent:nth-child(6) {
+  right: 25%;
+  top: 24%;
+  font-size: 17px;
+  animation-delay: -2.5s;
+}
+.accent:nth-child(7) {
+  right: 4%;
+  top: 61%;
+  animation-delay: -6s;
+}
+.accent:nth-child(8) {
+  left: 3%;
+  top: 72%;
+  width: 9px;
+  height: 9px;
+  animation-delay: -0.5s;
+}
+.paused .accent {
+  animation-play-state: paused;
+}
+.form-intro {
+  font-size: 14px;
+}
+.demo-notice,
+.art-caption {
+  font-size: 12px;
+  line-height: 1.75;
+}
+.field label {
+  font-size: 13px;
+  font-weight: 800;
+}
+.field input {
+  font-size: 14px;
+}
+.field-error {
+  font-size: 12px;
+}
+.form-options {
+  font-size: 12px;
+}
+.button {
+  font-size: 14px;
+  font-weight: 800;
+}
+.signup-note,
+.success-message {
+  font-size: 12px;
+}
+.privacy-note {
+  font-size: 11px;
+}
+.coming-notice,
+.text-link {
+  font-size: 13px;
+}
+@keyframes accent-float {
+  0%,
+  100% {
+    translate: 0 0;
+    opacity: 0.5;
+  }
+  50% {
+    translate: 0 -8px;
+    opacity: 0.8;
+  }
+}
+@media (max-width: 1050px) {
+  .nav-links {
+    gap: 19px;
+  }
+  .space-button strong {
+    font-size: 29px;
+  }
+  .space-topline {
+    font-size: 9px;
+  }
+  .space-description {
+    font-size: 11px;
+  }
+}
+@media (max-width: 780px) {
+  .nav-links {
+    gap: 6px;
+  }
+  .space-grid {
+    gap: 12px;
+  }
+  .space-button {
+    padding: 17px 13px;
+  }
+  .space-topline {
+    font-size: 8px;
+    letter-spacing: 0.3px;
+  }
+  .space-button strong {
+    font-size: 26px;
+  }
+  .space-description {
+    font-size: 11px;
+  }
+  .form-options {
+    font-size: 11px;
+  }
+  .home-kicker {
+    font-size: 10px;
+  }
+  .hero-copy p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 570px) {
+  .hero-copy p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+  .space-button strong {
+    font-size: 30px;
+  }
+  .space-topline {
+    font-size: 10px;
+    letter-spacing: 0.7px;
+  }
+  .space-description {
+    font-size: 12px;
+  }
+  .home-kicker {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+  .home-footnote {
+    font-size: 11px;
+  }
+  .site-footer {
+    font-size: 10px;
+  }
+  .loading-inner > .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  .loading-inner p {
+    font-size: 14px;
+  }
+  .loading-caption {
+    font-size: 11px;
+    margin-left: 18px;
+    margin-right: 18px;
+  }
+  .loader-track {
+    margin: 60px 25px 0;
+  }
+  .character-head {
+    width: 66px;
+  }
+  .accent:nth-child(3),
+  .accent:nth-child(6),
+  .accent:nth-child(7),
+  .accent:nth-child(8) {
+    display: none;
+  }
+  .accent:nth-child(1) {
+    left: 3%;
+    top: 11%;
+    font-size: 18px;
+  }
+  .accent:nth-child(2) {
+    right: 6%;
+    top: 4%;
+    width: 10px;
+    height: 10px;
+  }
+  .accent:nth-child(4) {
+    right: 3%;
+    top: 27%;
+    font-size: 21px;
+  }
+  .accent:nth-child(5) {
+    left: 3%;
+    top: 33%;
+    width: 10px;
+  }
+  .form-options {
+    font-size: 12px;
+  }
+  .signin-art > p {
+    font-size: 12px;
+  }
+  .signin-form > .eyebrow {
+    font-size: 10px;
+  }
+  .signin-art > .eyebrow {
+    font-size: 9px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .accent {
+    animation: none;
+  }
+  .flight-trail {
+    display: none;
+  }
+}
+
+/* Pages receive focus after routing; keep focus rings on interactive controls. */
+main[tabindex="-1"]:focus {
+  outline: none;
+}
